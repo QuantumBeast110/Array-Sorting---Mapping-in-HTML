@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Array sorting and mapping in JavaScript</h2>
+    <p>Click the to sort array in ascending order</p>
+    <button onclick="ascending()">Ascending Order</button>
+    <button onclick="decending()">decending Order</button>
+    <button onclick="refresh()">Refresh</button>
+    <p id="result"></p>
+    <script>
+        var points = [40, 100, 1, 5, 25, 10];
+        document.getElementById("result").innerHTML = points;
+        function ascending() {
+            points.sort(function (a, b) { return a - b });
+            document.getElementById("result").innerHTML = points;
+        }
+        function decending() {
+            points.sort(function (a, b) { return b - a });
+            document.getElementById("result").innerHTML = points;
+        }
+        function refresh() {
+            points = [40, 100, 1, 5, 25, 10];
+            document.getElementById("result").innerHTML = points;
+        }
+    </script>
+</body>
+
+</html>
